@@ -14,11 +14,11 @@ export default function Error({
       </h2>
 
       <p className="mt-2">
-        We couldn&apos;t load the logs. Please try again.
+        We couldn&apos;t load this page. Please try again.
       </p>
 
       <button
-        onClick={() => reset()}
+        onClick={reset}
         className="mt-4 border-2 border-ink bg-sun px-4 py-2 font-bold"
       >
         Try again
